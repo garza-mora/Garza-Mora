@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   
+     <!--CSS PROPIO-->
+   
+   <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/Logo_2.png">
+
+    <!--Font family google-->
+    <link href='https://fonts.googleapis.com/css?family=Amatic SC' rel='stylesheet'>
+    <!--Whatssap icon-->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <title>Garza Mora</title>
+    <meta name="Comida Caribeña" content="Comida tipica venezolana con variantes veganas">
+    <meta name="keywords" content="food,venezuelan">
+
+</head>
+
+<!--NAV-BAR-->
+<header>
+
+    <nav class="navbar navbar-expand-md navbar-dark  bd-navbar" >
+
+        <div class="container-fluid">
+             <!--LOGO GARZA MORA-->
+            <a class="navbar-brand" href="index.html" >
+               
+                <img src="img/Logo_2.png" alt="" width="100" href="index.html">
+            </a>
+            <button class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#menu"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toogle navigation">
+            
+            
+                <span class="navbar-toggler-icon"></span>
+            </button> 
+
+            <!--ELEMENTOS DEL MENÚ-->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto" style="width: 200px;" >
+                    <li class="nav-item"><a class="nav-link h6" style="color: purple;"  href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link h6" style="color: purple;" href="historia.html">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link h6" style="color: purple;" href="servicio.html">Servicios</a></li>
+                    <!-- 
+Este bloque crea un ítem del menú de navegación (navbar) con un dropdown llamado "Menú".
+- <li class="nav-item dropdown"> define que este elemento es parte de la navegación y contiene un menú desplegable.
+- <a class="nav-link h6 dropdown-toggle"> es el enlace visible que el usuario ve como "Menú".
+    • style="color: purple;" le da color púrpura al texto.
+    • href="menu.html" hace que también sea un enlace clickeable.
+    • data-bs-toggle="dropdown" habilita el comportamiento de dropdown con Bootstrap.
+- <ul class="dropdown-menu"> contiene las opciones del menú desplegable.
+    • Cada <li><a class="dropdown-item"> es un enlace dentro del menú:
+        - "Team Salado" → redirige a menu.html
+        - "Team Dulce" → redirige a dulce.html
+
+<li class="nav-item dropdown">
+    <a class="nav-link h6 dropdown-toggle" style="color: purple;" href="menu.html"
+       id="navbarDropdown" role="button" data-bs-toggle="dropdown">Menú</a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item text-white" href="menu.html">Team Salado</a></li>
+        <li><a class="dropdown-item text-white" href="dulce.html">Team Dulce</a></li>
+    </ul>
+</li>-->
+
+                      <hr class="text-white-50">
+  
+                      <li class="nav-item"><a class="nav-link h6"  style="color: purple;"href="receta.html">Receta</a></li>
+                      <li class="nav-item"><a class="nav-link h6"  style="color: purple;"href="budare.html">Budare</a></li>
+
+  
+                  </ul>
+                <!--ENLACES REDES SOCIALES-->
+                <ul class="navbar-nav flex-row flex-wrap text-light">
+
+                   <li class="nav item col-6 col-md-auto p-3"><a href="https://www.instagram.com/garza.mora/"><i class="fa fa-instagram" style="font-size:15px;color:purple"></i></a></li>
+                   <li class="nav item col-6 col-md-auto p-3">
+                    <a href="https://api.whatsapp.com/send?phone=092010787" class="btn-wsp" style="font-size:15px;color:purple" target="_blank">
+                        <i class="fa fa-whatsapp my-float"></i>
+                    </a>
+                </li>
+             
+           </ul>
+          
+            </div>
+        </div>
+
+    </nav>
+</header>
+
+
+<!--TIMELINE-->
+<main>
+<div class="timeline">
+    <div class="container-1 left">
+        <div class="content">
+            <h2>Caracas</h2>
+            <img src="img/caracas.jpg" alt="caracas">
+            <p>Nací y crecí en la ciudad de Caracas, la ciudad de los techos rojos, es una de las ciudades con
+                mayor diversidad gastronómica. En Caracas hay restaurantes del estilo que se te pase por la
+                cabeza. En mi caso, la influencia viene de lo enseñado por las matriarcas de la familia, la
+                señora Ana y la abuela Juba, donde las mezclas de sabores resaltaban, siempre había un…
+                Mariana prueba a ver si está bien de sal o si le falta pimienta. Recetas como las hallacas, torta
+                tres leches vienen llenas de secretos familiares y además se consideran secreto de estado.
+            </p>
+        </div>
+    </div>
+
+    <div class="container-1 right">
+        <div class="content">
+            <h2>Artigas</h2>
+            <img src="img/m_artigas.jpg"  alt="Artigas">
+            <p>Al emigrar de una ciudad tan ruidosa como Caracas y caer en la ciudad más alegre y con más
+                influencia regional como lo es Artigas, la ciudad del carnaval perenne, mi cerebro y mis sentidos
+                explotaron, en Artigas se va pasito a pasito con los sentidos abiertos identificando donde se
+                mezcla lo mejor de las tierras del Norte de Uruguay y de Rio Grande del Sur, Brasil.
+                ¡Que rica que es la galleta cuadrada de la Méndez!
+                Como diría mi muy querido Fabián Severo la música, la tierra todo junto… yo le agrego y la
+                comida. 
+            </p>
+        </div>
+    </div>
+    <div class="container-1 left">
+        <div class="content">
+            <h2>Paysandú</h2>
+            <img src="img/m_paysandu.jpg" alt="paysandú">
+            <p>Si tuviese que escoger otro lugar para vivir en Uruguay seria en Paysandú. ¡Como me gustan esos pagos! 
+                Trabajé una temporada en el lugar más escondido donde puede haber un restaurante, Casablanca, en la pulpería. 
+                ¡Que lugar maravilloso! o sea vivir esos meses en este pueblito de menos de 1000 habitantes me cambio la visión
+                 de lo importante. Trabajar en una cocina donde antes de entrar tenías que pasar por la huerta a 
+                 recoger los alimentos te cambia todo, te cambia así te resistas. 
+                
+                 
+            </p>
+        </div>
+    </div>
+
+
+    
+        <div class="container-1 right">
+            <div class="content">
+                <h2>Montevideo</h2>
+                <img src="img/m_montevideo.jpg" alt="Montevideo">
+                <p>Luego de 3 años, volver a vivir en la capital del Uruguay puede resultar desafiante la adaptación a la ciudad, 
+                    donde el ritmo es totalmente diferente, regresar al inicio de todo, reencontrarse con lo olvidado y plantearse nuevos
+                     desafíos, crear espacios donde se pueda cultivar y aprender.
+                    Hoy en Montevideo usted puede encontrar casi todo para hacerse su comida venezolana, y hermosamente de otros países.
+                     De Montevideo me encanta ir de feria en feria comprando lo que se vea más bonito y llamativo, como literalmente con los ojos.
+                    Me encanta que en esta hermosa ciudad la gente se esté animando a comer más cositas de otras latitudes. 
+                    
+                </p>
+            </div>
+        </div>
+
+        <div class="container-1 left">
+            <div class="content">
+                <h2>Huerta</h2>
+                <img class="huerta"src="img/m_huerta.jpg" alt="huerta">
+                <p>No me imagino una casa sin huerta, es algo así como lo que pasa con los tatuajes, tienes una planta y no vas a parar. 
+                    Tengo una huerta en casa donde tengo muchas aromáticas, algunos comestibles y muchas flores. Que rico poder cosechar alimentos y comerlos así con esa simpleza que enamora. 
+                    Participo y apoyo en varios proyectos relacionados a la conservación ambiental; uno de mis más queridos es la huerta comunitaria Misiones Verde. Dense una vuelta que siempre una mano ayuda. 
+                    
+                </p>
+            </div>
+        </div>
+
+        <div class="container-1 right">
+            <div class="content">
+                <h2>San Juan, Goes Migrante, Candombe</h2>
+                <img src="img/m_sanjuan.jpeg" alt="Montevideo">
+                <p>La conexión con la cultura siendo migrante se va dando a medida que valorizas el espacio donde estas y el de dónde vienes. 
+                 Participé por varios años en una comparsa de candombe bailando como mama vieja, Ecos de Palermo me abrazó en esos años que andaba por la ciudad y conocía pocas personas. Pisé Islas de Flores 3 años con ellos. Con Elegguá tuve el honor de bailar no sólo en las llamadas de Isla de Flores sino en las Llamadas de San Telmo en Buenos Aires, Argentina. 
+                 Actualmente hay dos expresiones culturales que me roban el corazón, en las cuales participo desde su génesis y que nacieron desde ese acercamiento hermoso a la Comisión de Vecinas y Vecinos Plaza de Las Misiones del Barrio Goes. 
+                 Ver como se multiplican año a año me llenan de agradecimiento y me conmueven grandemente, agradezco mucho por ser parte de los tambores afrovenezolanos de San Juan y de Goes Migrante. 
+                    
+                    
+                </p>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+
+
+  <!--FOOTER-->
+  <footer id="footer">
+    <div class="container-fluid text-light">
+  
+      <div class="row">
+        <div class="col-lg-3 col-md-6">
+          <h4>Garza Mora</h4>
+          <p>Servicio de catering privado</p> <br>
+          
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4>Nuestras redes sociales</h4>
+          <ul class="navbar-nav flex-row flex-wrap text-light">
+  
+           <li class="nav item col-6 col-md-auto p-3"><a href="https://www.instagram.com/garza.mora/"><i class="fa fa-instagram" style="font-size:15px;color:purple"></i></a></li>
+           <li class="nav item col-6 col-md-auto p-3">
+            <a href="https://api.whatsapp.com/send?phone=092010787" class="btn-wsp" style="font-size:15px;color:purple" target="_blank">
+                <i class="fa fa-whatsapp my-float"></i>
+            </a>
+        </li>
+     
+   </ul>
+  
+  
+  
+          
+        </div>
+        <div class="col-lg-3 col-md-6">
+  
+            <h4>Contactanos </h4>
+          <p style="color: purple;"> <strong>Dr. Joaquín Requena y Gustavo
+            Gallinal  <br> Barrio Jacinto Vera<br>
+          Montevideo, Uruguay 🌎 </strong> <br>
+          
+          <br>
+        </p>
+        
+          
+        </div>
+        <div class="col-lg-3 col-md-6"> 
+    
+          
+  
+            <h4>News Letter</h4>
+            <p>Si queres enterarte de todas las novedades en nuestro menú escribenos</p> <hr>
+            <form action="post">
+              <p id="mail_Garza" style="color: purple; font-weight: bold;">garzamorave@gmail.com</p>
+              
+            </form>
+    
+          </div>
+    
+          </div>
+        </div>
+    
+      </div>
+  
+      <a href="https://api.whatsapp.com/send?phone=598092010787&text=Hola,quiero comprar menú navideño" class="float bounce" target="_blank">
+        <i class="fa fa-whatsapp my-float2"></i>
+        </a>
+    
+    </footer>
+  
+  
+
+
+
+  <script src="https://kit.fontawesome.com/c604e8d5b8.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>   
+</body>
+
+
+</html>
